@@ -21,7 +21,7 @@ I'm a software engineer interested in robotics, autonomous driving, and develope
 ## Current focus · 近期方向
 
 - **ROS2Drive** — building a multi-scenario autonomous driving stack on ROS 2.
-- **ROS2Drive Cloud** — developing vehicle management, mission dispatch, monitoring, telemetry, data replay, and remote operation capabilities.
+- **AILab** — exploring AI model training, perception, inference deployment, and agent engineering.
 - **Engineering tools** — creating practical C++/Qt, Python, and web tools to improve development workflows.
 - **Knowledge sharing** — maintaining technical notes and general-knowledge resources on my personal website.
 
@@ -43,18 +43,18 @@ I'm a software engineer interested in robotics, autonomous driving, and develope
 | Project | Description |
 |---|---|
 | [ROS2Drive](https://github.com/frankwang98/ROS2Drive) | A multi-scenario autonomous driving stack built on ROS 2. ROS 2 驱动的多场景自动驾驶软件栈。 |
-| [ROS2Drive-Cloud](https://github.com/frankwang98/ROS2Drive-Cloud) | Cloud services for vehicle management, mission dispatch, monitoring, telemetry, replay, and remote operation. |
+| [AILab](https://github.com/frankwang98/AILab) | AI engineering experiments: learning, perception, inference and agents. |
+| [webnav](https://frankwang98.asia/webnav/) | Web navigation and internet discovery. |
 | [ModernLife101](https://github.com/frankwang98/ModernLife101) | A guide to understanding the modern world through short reads and exploration. 现代世界生存与探索指南。 |
-| [qt_custom_widget](https://github.com/frankwang98/qt_custom_widget) | Reusable custom widgets for Qt applications. Qt 应用的自定义控件集合。 |
+| [RoboFleet](https://github.com/frankwang98/RoboFleet) | Archived reference project for fleet monitoring and mission dispatch. |
 
-> The projects above reflect my current interests and ongoing work. For older experiments and archived repositories, please see the full [repository list](https://github.com/frankwang98?tab=repositories).
+> The projects above include current work and selected archived references. For older experiments and archived repositories, please see the full [repository list](https://github.com/frankwang98?tab=repositories).
 
 ## 📚 Knowledge & writing · 知识与写作
 
 | Entry | Focus |
 |---|---|
 | [Awesome Hub](https://frankwang98.asia/awesome_hub/) | Technology, C++, ROS2, autonomous driving, and embodied intelligence. |
-| [Education Hub](https://frankwang98.asia/education_hub/) | Fundamentals, general knowledge, and lifelong learning. 基础知识、通识教育与终身学习。 |
 | [Personal Website](https://frankwang98.asia/) | A unified entrance to my projects, notes, and articles. |
 | [Articles](https://devfrank.blog.csdn.net/) | Engineering practice, troubleshooting, and lessons learned. |
 
